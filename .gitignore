@@ -1,0 +1,48 @@
+# Python / Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Project-specific / RAG Pipeline
+data/vector_store/
+models/
+*.pdf
+!data/pdf/.gitkeep
+data/text_files/*.txt
+
+# Jupyter / Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
